@@ -2,9 +2,9 @@
 
 M.Sc. student in Computer Science at the **University of Chinese Academy of Sciences (UCAS)**, where I also received my B.Sc.
 
-My research focuses on **multimodal post-training, image-editing benchmarks, and representation learning**.
+My research focuses on **world models, multimodal post-training, image-editing benchmarks, and representation learning**.
 
-[Email](mailto:wangyuanxiang19@mails.ucas.ac.cn) · [OpenReview](https://openreview.net/profile?id=~Yuanxiang_Wang4)
+[Email](mailto:wangyuanxiang19@mails.ucas.ac.cn) · [Google Scholar](https://scholar.google.com/citations?user=CNlcErwAAAAJ) · [OpenReview](https://openreview.net/profile?id=~Yuanxiang_Wang4)
 
 [Research highlight](#research-highlight) · [Publications](#accepted-publications) · [Projects](#selected-projects) · [Updates](#recent-updates)
 
@@ -49,6 +49,7 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 
 | Project | Focus | Resources |
 | :--- | :--- | :--- |
+| **Code-as-VAE** | Executable program latents and brush-stroke synthesis for video reconstruction. | [Paper](https://arxiv.org/abs/2612.22347) · [Code](https://github.com/yhz5613813/Code-as-VAE) |
 | **CadFlow** | CAD infrastructure for agents, with programmable geometry, structured feedback, and CAD export. | [GitHub](https://github.com/yhz5613813/CadFlow) |
 | **VDEBench** | A bilingual benchmark with 3,506 instruction-guided document-image editing examples. | [Paper](https://arxiv.org/abs/2602.00122) · [Code](https://github.com/zion-zion-zion/VDE-Bench) · [Dataset](https://huggingface.co/datasets/hongzhuyi/VDEBench) |
 | **MultiInteract-Bench** | Benchmarking multi-step interactive webpage generation from visual sequences. | [Code](https://github.com/zion-zion-zion/MultiInteract-Bench) · [Dataset](https://huggingface.co/datasets/zionzionzion/MultiInteract-Bench) |
@@ -56,6 +57,7 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 
 ## Recent updates
 
+- **2026.12** — Released [Code-as-VAE](https://arxiv.org/abs/2612.22347) on arXiv and [GitHub](https://github.com/yhz5613813/Code-as-VAE): executable program latents for video reconstruction.
 - **2026.12** — [Delta-JEPA](https://arxiv.org/abs/2606.31232) was accepted at **AAAI 2027**, with code and checkpoints released on [GitHub](https://github.com/PaddiHunter/Delta-JEPA).
 - **2026.11** — [VDEBench](https://huggingface.co/datasets/hongzhuyi/VDEBench) is listed as a Hugging Face official benchmark.
 - **2026.11** — Released [Model Iteration Skills](https://github.com/yuanxiang02/model-iteration-skills), a v0.4.0 prototype for controlled local model iteration.
@@ -66,7 +68,6 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 <summary>Earlier updates</summary>
 
 - **2026.04** — [L2Dir](https://github.com/tianyuzong/L2Dir_ACL2026) on GitHub: training and evaluation code for multimodal retrieval.
-
 - **2026.02** — [MultiInteract-Bench](https://github.com/zion-zion-zion/MultiInteract-Bench) on GitHub: a benchmark for interactive webpage generation. [Dataset](https://huggingface.co/datasets/zionzionzion/MultiInteract-Bench).
 - **2025.11** — [DGIMVCM](https://arxiv.org/abs/2511.11181) became available on arXiv. [Code](https://github.com/PaddiHunter/DGIMVCM).
 - **2025.08** — [FAIRGAMER](https://arxiv.org/abs/2508.17825) became available on arXiv. [Code](https://github.com/BingkangShi/FairGamer).
