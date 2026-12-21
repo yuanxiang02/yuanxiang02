@@ -20,10 +20,20 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 
 ## Accepted publications
 
+- **Delta-JEPA: Transition-Geometry Regularization for Action-Sensitive World Models**  
+  **AAAI 2027**  
+  Transition-geometry regularization via latent difference action decoding for action-sensitive visual world models.  
+  [Paper](https://arxiv.org/abs/2606.31232) · [Code](https://github.com/PaddiHunter/Delta-JEPA)
+
+- **JTCSE: Joint Tensor-Modulus Constraints and Cross-Attention for Unsupervised Contrastive Learning of Sentence Embeddings**  
+  **Neural Networks · Vol. 206**  
+  Joint tensor-modulus constraints and cross-attention for unsupervised contrastive sentence embeddings.  
+  [Paper](https://doi.org/10.1016/j.neunet.2026.109724) · [arXiv](https://arxiv.org/abs/2505.02366) · [Code](https://github.com/tianyuzong/JTCSE)
+
 - **Dynamic Deep Graph Learning for Incomplete Multi-View Clustering with Masked Graph Reconstruction Loss**  
   **AAAI 2026 · Poster** · Co-first author.  
   Dynamic graph learning and masked reconstruction for clustering with missing views.  
-  [Paper](https://arxiv.org/abs/2511.11181) · [Code](https://github.com/PaddiHunter/DGIMVCM)
+  [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40091) · [Code](https://github.com/PaddiHunter/DGIMVCM)
 
 - **L2Dir: Integrating L2-Norm and Directional Alignment for Unsupervised Contrastive Representation Learning in Multimodal Retrieval**  
   **ACL 2026 · Main Conference**  
@@ -33,7 +43,7 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 - **FAIRGAMER: Evaluating Social Biases in LLM-Based Video Game NPCs**  
   **ACL 2026 · Main Conference**  
   Evaluating social biases across transaction, cooperation, and competition.  
-  [Paper](https://arxiv.org/abs/2508.17825) · [Code](https://github.com/BingkangShi/FairGamer)
+  [Paper](https://aclanthology.org/2026.acl-long.2015/) · [Code](https://github.com/BingkangShi/FairGamer)
 
 ## Selected projects
 
@@ -46,13 +56,16 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 
 ## Recent updates
 
+- **2026.12** — [Delta-JEPA](https://arxiv.org/abs/2606.31232) was accepted at **AAAI 2027**, with code and checkpoints released on [GitHub](https://github.com/PaddiHunter/Delta-JEPA).
 - **2026.11** — [VDEBench](https://huggingface.co/datasets/hongzhuyi/VDEBench) is listed as a Hugging Face official benchmark.
 - **2026.11** — Released [Model Iteration Skills](https://github.com/yuanxiang02/model-iteration-skills), a v0.4.0 prototype for controlled local model iteration.
+- **2026.10** — [JTCSE](https://doi.org/10.1016/j.neunet.2026.109724) was published in *Neural Networks*.
 - **2026.10** — Updated the [VDE Bench preprint](https://arxiv.org/abs/2602.00122v5) to v5.
-- **2026.04** — [L2Dir](https://github.com/tianyuzong/L2Dir_ACL2026) on GitHub: training and evaluation code for multimodal retrieval.
 
 <details>
 <summary>Earlier updates</summary>
+
+- **2026.04** — [L2Dir](https://github.com/tianyuzong/L2Dir_ACL2026) on GitHub: training and evaluation code for multimodal retrieval.
 
 - **2026.02** — [MultiInteract-Bench](https://github.com/zion-zion-zion/MultiInteract-Bench) on GitHub: a benchmark for interactive webpage generation. [Dataset](https://huggingface.co/datasets/zionzionzion/MultiInteract-Bench).
 - **2025.11** — [DGIMVCM](https://arxiv.org/abs/2511.11181) became available on arXiv. [Code](https://github.com/PaddiHunter/DGIMVCM).
