@@ -56,6 +56,7 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
 
 | Project | Focus | Resources |
 | :--- | :--- | :--- |
+| **Delta-JEPA** | Transition-geometry regularization via latent difference action decoding for action-sensitive visual world models (**AAAI 2027**). | [Paper](https://arxiv.org/abs/2606.31232) · [Code](https://github.com/PaddiHunter/Delta-JEPA) |
 | **Code-as-VAE** | Executable program latents and brush-stroke synthesis for video reconstruction. | [Paper](https://arxiv.org/abs/2612.22347) · [Code](https://github.com/yhz5613813/Code-as-VAE) |
 | **CadFlow** | CAD infrastructure for agents, with programmable geometry, structured feedback, and CAD export. | [GitHub](https://github.com/yhz5613813/CadFlow) |
 | **VDEBench** | A bilingual benchmark with 3,506 instruction-guided document-image editing examples. | [Paper](https://arxiv.org/abs/2602.00122) · [Code](https://github.com/zion-zion-zion/VDE-Bench) · [Dataset](https://huggingface.co/datasets/hongzhuyi/VDEBench) |
