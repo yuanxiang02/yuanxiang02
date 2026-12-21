@@ -45,6 +45,13 @@ Included in the [Hugging Face official benchmark directory](https://huggingface.
   Evaluating social biases across transaction, cooperation, and competition.  
   [Paper](https://aclanthology.org/2026.acl-long.2015/) · [Code](https://github.com/BingkangShi/FairGamer)
 
+## Selected preprints
+
+- **Dec 2026** · [Code-as-VAE: Executable Program Latents for Video Reconstruction](https://arxiv.org/abs/2612.22347)
+- **Oct 2026** · [Can One Hear Geometry? Gauge-Invariant Spectral Descriptors for Text-to-B-rep Retrieval](https://arxiv.org/abs/2610.33484)
+- **Jan 2026** · [VDE Bench: Evaluating the Capability of Image Editing Models to Modify Visual Documents](https://arxiv.org/abs/2602.00122)
+- **Jan 2026** · [RPO: Reinforcement Fine-Tuning with Partial Reasoning Optimization](https://arxiv.org/abs/2601.19404)
+
 ## Selected projects
 
 | Project | Focus | Resources |
